@@ -1,0 +1,16 @@
+services:
+  db:
+    image: postgres:15-alpine
+    container_name: storybook
+    environment:
+      POSTGRES_DB: coverstorydb
+      POSTGRES_USER: csuser
+      POSTGRES_PASSWORD: coverstory2025
+    ports:
+      - "5432:5432"
+    volumes:
+      - db_data:/var/lib/postgresql/data
+      - ./init/002_schema.sql:/docker-entrypoint-initdb.d/002_schema.sql:ro
+
+volumes:
+  db_data:

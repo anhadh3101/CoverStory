@@ -1,0 +1,59 @@
+# OS / Editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.swp
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.log
+*.coverage
+.pytest_cache/
+.mypy_cache/
+.venv/
+venv/
+env/
+
+# Flask/Backend
+backend/__pycache__/
+backend/venv/
+backend/.env
+backend/*.log
+backend/.pytest_cache/
+backend/.mypy_cache/
+backend/generated_cover_letters/
+
+# Node/Frontend
+frontend/node_modules/
+frontend/build/
+frontend/.env
+frontend/npm-debug.log*
+frontend/yarn-error.log*
+frontend/.parcel-cache/
+frontend/.cache/
+
+# Docker
+*.pid
+*.seed
+docker-compose.override.yml
+
+# Logs & temp
+logs/
+*.tmp
+*.temp
+*.bak
+
+# Mac
+Icon?
+.AppleDouble
+.LSOverride
+
+# Archive files
+*.zip
+*.tar
+*.tar.gz
+*.tgz
